@@ -51,4 +51,6 @@ eae232117aac4555e430ec93fa11e20cfa9e49b86a9440f3617882f634e6d7aa  pypi_releases.
 ```
 
 ## Change log
-None yet.
+- **2026-12-29, collection stopped and restarted.** The npm collection crashed after 1,030 of 8,463 advisories on a historical revision that is not valid JSON. The collector now keeps such text and marks it, and an advisory whose first revision is invalid is excluded and counted.
+- **2026-12-29, unplanned early look.** The npm analysis was run by mistake on those 1,030 advisories before the collection was complete (670 analysed; unsafe fixes 2 of 678, fixes added later 11 of 66, releases added 9 of 736). No hypothesis, definition or threshold was changed afterwards.
+- PyPI results now come from the complete collection (`results/pypi.json`).

@@ -39,6 +39,15 @@ def paths(zip_path, eco):
     return out
 
 
+def read(blob):
+    """A few historical files are not valid JSON; keep their text and mark them instead of guessing."""
+    text = (blob or {}).get("text")
+    try:
+        return {"record": json.loads(text) if text else None}
+    except json.JSONDecodeError:
+        return {"record": None, "invalid": text}
+
+
 def batch(items, out):
     """items: up to 10 (id, path). First the commit lists, then the file at each commit."""
     q = "ref(qualifiedName:\"main\"){target{...on Commit{" + "".join(
@@ -56,7 +65,7 @@ def batch(items, out):
         for k, (i, n) in enumerate(part):
             t = b[f"b{k}"]
             got.setdefault(i, []).append({"oid": n["oid"], "date": n["committedDate"], "message": n["messageHeadline"],
-                                          "record": json.loads(t["text"]) if t and t.get("text") else None})
+                                          **read(t)})
     for i, (g, _) in enumerate(items):
         (out / f"{g}.json").write_text(json.dumps(got.get(i, [])), encoding="utf8")
     return 0

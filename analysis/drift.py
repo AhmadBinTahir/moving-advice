@@ -90,9 +90,13 @@ def load(eco, folder, rel_path):
                 pass
     rows, flow = [], Counter()
     for f in sorted(Path(folder).glob("*.json")):
-        H = [h for h in json.loads(f.read_text(encoding="utf8")) if h["record"]]
+        every = json.loads(f.read_text(encoding="utf8"))
+        H = [h for h in every if h["record"]]
         flow["advisories"] += 1
-        if not H:
+        flow["revisions that are not valid JSON"] += sum("invalid" in h for h in every)
+        if every and "invalid" in every[0]:
+            flow["first revision is not valid JSON"] += 1
+        elif not H:
             flow["no readable revision"] += 1
         elif H[0]["date"] < START:
             flow["first seen before March 2022"] += 1

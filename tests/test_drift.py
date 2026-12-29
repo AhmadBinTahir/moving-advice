@@ -59,3 +59,10 @@ def test_stale_no_fix_counts_from_release_of_the_fix():
 def test_timing():
     r = timing([{"package": "a", "d": 10}, {"package": "a", "d": 40}, {"package": "b", "d": 50}], "d")
     assert r["median"]["est"] == 40 and r["over_30"]["est"] == .6667 and r["packages"] == 2
+
+
+def test_invalid_json_is_kept_and_marked():
+    sys.path.insert(0, str(Path(__file__).parent.parent / "collect"))
+    from history import read
+    assert read({"text": '{"a": 1}'}) == {"record": {"a": 1}} and read(None) == {"record": None}
+    assert read({"text": '{"a": "\\x"}'})["record"] is None and "invalid" in read({"text": '{"a": "\\x"}'})
