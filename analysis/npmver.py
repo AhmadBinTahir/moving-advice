@@ -21,7 +21,7 @@ class NpmVersion:
     is_prerelease = property(lambda self: self.key[3] == 0)
 
     def __eq__(self, o):
-        return self.key == o.key
+        return isinstance(o, NpmVersion) and self.key == o.key
 
     def __lt__(self, o):
         return self.key < o.key

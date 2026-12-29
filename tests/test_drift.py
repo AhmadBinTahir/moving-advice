@@ -66,3 +66,12 @@ def test_invalid_json_is_kept_and_marked():
     from history import read
     assert read({"text": '{"a": 1}'}) == {"record": {"a": 1}} and read(None) == {"record": None}
     assert read({"text": '{"a": "\\x"}'})["record"] is None and "invalid" in read({"text": '{"a": "\\x"}'})
+
+
+def test_open_range_can_be_compared_on_npm():
+    from npmver import NpmVersion
+    def npm(r):
+        r["record"]["affected"][0]["package"]["ecosystem"] = "npm"
+        return r
+    r = compare([npm(rev(1, [I("0"), F("2.0.0")])), npm(rev(2, [I("0")]))], "npm", str, NpmVersion, {})[0]
+    assert r["range_changed"] and r["unsafe_fix"]
