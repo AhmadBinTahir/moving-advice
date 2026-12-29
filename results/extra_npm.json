@@ -1,0 +1,550 @@
+{
+ "cases": 33,
+ "advisories": 31,
+ "kinds": {
+  "installable version now listed as affected": 28,
+  "named version is not in the registry": 4,
+  "only a prerelease changed": 1
+ },
+ "installable": 28,
+ "installable_advisories": 26,
+ "installable_share": 0.00495,
+ "installable_within_1_day": 4,
+ "installable_over_30_days": 11,
+ "installable_over_180_days": 7,
+ "high_or_critical": 15,
+ "no_fix_now": 2,
+ "reversed": 5,
+ "reversed_advisories": 3,
+ "text_unchanged": 10,
+ "text_mentions_it": 1,
+ "over_1m_monthly_downloads": 18,
+ "list": [
+  {
+   "id": "GHSA-2756-j7rr-9464",
+   "package": "unzipper",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.12.4"
+   ],
+   "new_fix": [
+    "0.12.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-12-07",
+   "days": 4.1
+  },
+  {
+   "id": "GHSA-2v37-7h3g-55p8",
+   "package": "nanoid",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.3.17"
+   ],
+   "new_fix": [
+    "3.3.18",
+    "5.1.6"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-08-07",
+   "days": 5.8
+  },
+  {
+   "id": "GHSA-4r6h-8v6p-xvw6",
+   "package": "xlsx",
+   "severity": "HIGH",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "0.19.3"
+   ],
+   "new_fix": [],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-04-24",
+   "days": 878.7
+  },
+  {
+   "id": "GHSA-5m5x-9j46-h678",
+   "package": "element-plus",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.11.0"
+   ],
+   "new_fix": [],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-09-10",
+   "days": 1.9
+  },
+  {
+   "id": "GHSA-5pgg-2g8v-p4x9",
+   "package": "xlsx",
+   "severity": "HIGH",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "0.20.2"
+   ],
+   "new_fix": [],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-04-10",
+   "days": 526.9
+  },
+  {
+   "id": "GHSA-5pq3-h73f-66hr",
+   "package": "aws-cdk-lib",
+   "severity": "LOW",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.184.0"
+   ],
+   "new_fix": [
+    "2.189.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-03-24",
+   "days": 16.4
+  },
+  {
+   "id": "GHSA-6wcc-39rp-hh9p",
+   "package": "@hypequery/clickhouse",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.0.2"
+   ],
+   "new_fix": [
+    "2.5.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": true,
+   "first": "2026-07-28",
+   "days": 6.9
+  },
+  {
+   "id": "GHSA-6xv4-9cqp-92rh",
+   "package": "@messageformat/runtime",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.0.1"
+   ],
+   "new_fix": [
+    "3.0.2"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2025-09-24",
+   "days": 35.7
+  },
+  {
+   "id": "GHSA-87r5-mp6g-5w5j",
+   "package": "jsonpath",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.2.1"
+   ],
+   "new_fix": [
+    "1.3.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-02-12",
+   "days": 5.3
+  },
+  {
+   "id": "GHSA-8r88-6cj9-9fh5",
+   "package": "@supabase/auth-js",
+   "severity": "LOW",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.69.1"
+   ],
+   "new_fix": [
+    "2.70.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-05-27",
+   "days": 342.9
+  },
+  {
+   "id": "GHSA-964p-j4gg-mhwc",
+   "package": "flowise",
+   "severity": "CRITICAL",
+   "kind": "only a prerelease changed",
+   "old_fix": [
+    "2.2.7-patch.1"
+   ],
+   "new_fix": [
+    "3.0.8"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-10-03",
+   "days": 9.8
+  },
+  {
+   "id": "GHSA-96g7-g7g9-jxw8",
+   "package": "happy-dom",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "15.10.1"
+   ],
+   "new_fix": [
+    "15.10.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-11-06",
+   "days": 0.2
+  },
+  {
+   "id": "GHSA-f23m-r3pf-42rh",
+   "package": "lodash",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "4.18.0"
+   ],
+   "new_fix": [
+    "4.18.1"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2026-04-01",
+   "days": 215.7
+  },
+  {
+   "id": "GHSA-f23m-r3pf-42rh",
+   "package": "lodash-es",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "4.18.0"
+   ],
+   "new_fix": [
+    "4.18.1"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2026-04-01",
+   "days": 215.7
+  },
+  {
+   "id": "GHSA-f23m-r3pf-42rh",
+   "package": "lodash-amd",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "4.18.0"
+   ],
+   "new_fix": [
+    "4.18.1"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2026-04-01",
+   "days": 215.7
+  },
+  {
+   "id": "GHSA-g3ch-rx76-35fx",
+   "package": "vue-template-compiler",
+   "severity": "MODERATE",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "3.0.0"
+   ],
+   "new_fix": [],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-07-23",
+   "days": 526.2
+  },
+  {
+   "id": "GHSA-h755-8qp9-cq85",
+   "package": "protobufjs",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "7.2.4"
+   ],
+   "new_fix": [
+    "6.11.4",
+    "7.2.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-07-07",
+   "days": 278.0
+  },
+  {
+   "id": "GHSA-h8h6-7752-g28c",
+   "package": "manifest",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "4.9.1"
+   ],
+   "new_fix": [
+    "4.9.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-03-03",
+   "days": 1.1
+  },
+  {
+   "id": "GHSA-mg2h-6x62-wpwc",
+   "package": "fastify",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "5.3.1"
+   ],
+   "new_fix": [
+    "4.29.1",
+    "5.3.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-04-18",
+   "days": 0.2
+  },
+  {
+   "id": "GHSA-p6x5-p4xf-cc4r",
+   "package": "math-codegen",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.4.3"
+   ],
+   "new_fix": [
+    "0.4.4"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-04-17",
+   "days": 235.1
+  },
+  {
+   "id": "GHSA-p9cg-vqcc-grcx",
+   "package": "@fedify/fedify",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.11.1"
+   ],
+   "new_fix": [
+    "0.10.2",
+    "0.11.2",
+    "0.9.2"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2024-07-05",
+   "days": 3.7
+  },
+  {
+   "id": "GHSA-pppg-cpfq-h7wr",
+   "package": "jsonpath-plus",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "10.0.0"
+   ],
+   "new_fix": [
+    "10.2.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-10-14",
+   "days": 29.0
+  },
+  {
+   "id": "GHSA-q9w4-w667-qqj4",
+   "package": "ckeditor-wordcount-plugin",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.17.11"
+   ],
+   "new_fix": [
+    "1.17.12"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-07-10",
+   "days": 0.7
+  },
+  {
+   "id": "GHSA-rp9m-7r4c-75qg",
+   "package": "fast-jwt",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "6.1.0"
+   ],
+   "new_fix": [
+    "6.2.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-04-03",
+   "days": 5.3
+  },
+  {
+   "id": "GHSA-vj76-c3g6-qr5v",
+   "package": "tar-fs",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.16.5",
+    "2.1.3"
+   ],
+   "new_fix": [
+    "1.16.6",
+    "2.1.4",
+    "3.1.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-09-24",
+   "days": 1.9
+  },
+  {
+   "id": "GHSA-vxmc-5x29-h64v",
+   "package": "bootstrap",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.4.1"
+   ],
+   "new_fix": [],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-11-18",
+   "days": 310.9
+  },
+  {
+   "id": "GHSA-w54x-r83c-x79q",
+   "package": "pepr",
+   "severity": "LOW",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.0.4"
+   ],
+   "new_fix": [
+    "1.0.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-01-15",
+   "days": 0.1
+  },
+  {
+   "id": "GHSA-w62p-hx95-gf2c",
+   "package": "@duckdb/duckdb-wasm",
+   "severity": "HIGH",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "1.29.3"
+   ],
+   "new_fix": [
+    "1.30.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-09-09",
+   "days": 0.2
+  },
+  {
+   "id": "GHSA-wgpv-6j63-x5ph",
+   "package": "flowise",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.0.5"
+   ],
+   "new_fix": [
+    "3.0.6"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-09-12",
+   "days": 2.8
+  },
+  {
+   "id": "GHSA-wp3c-266w-4qfq",
+   "package": "js-toml",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.1.1"
+   ],
+   "new_fix": [
+    "1.1.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-06-26",
+   "days": 130.2
+  },
+  {
+   "id": "GHSA-wxf3-4fvj-vqqx",
+   "package": "@saltcorn/cli",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.8.7"
+   ],
+   "new_fix": [
+    "0.8.8-beta.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-07-27",
+   "days": 41.0
+  },
+  {
+   "id": "GHSA-x2w5-725j-gf2g",
+   "package": "convict",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "6.2.2"
+   ],
+   "new_fix": [
+    "6.2.3"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-04-20",
+   "days": 37.3
+  },
+  {
+   "id": "GHSA-xffm-g5w8-qvg7",
+   "package": "@eslint/plugin-kit",
+   "severity": "LOW",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.3.3"
+   ],
+   "new_fix": [
+    "0.3.4"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-07-18",
+   "days": 9.9
+  }
+ ]
+}

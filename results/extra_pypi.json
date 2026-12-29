@@ -1,0 +1,544 @@
+{
+ "cases": 32,
+ "advisories": 32,
+ "kinds": {
+  "named version is not in the registry": 4,
+  "installable version now listed as affected": 24,
+  "only a prerelease changed": 4
+ },
+ "installable": 24,
+ "installable_advisories": 24,
+ "installable_share": 0.00451,
+ "installable_within_1_day": 2,
+ "installable_over_30_days": 16,
+ "installable_over_180_days": 7,
+ "high_or_critical": 13,
+ "no_fix_now": 0,
+ "reversed": 4,
+ "reversed_advisories": 4,
+ "text_unchanged": 12,
+ "text_mentions_it": 1,
+ "list": [
+  {
+   "id": "GHSA-258h-f687-4226",
+   "package": "pheonixappapi",
+   "severity": "MODERATE",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "0.2.4"
+   ],
+   "new_fix": [
+    "0.2.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-07-31",
+   "days": 103.9
+  },
+  {
+   "id": "GHSA-3jp2-3mrg-2vxc",
+   "package": "oauthlib",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "4.0.0"
+   ],
+   "new_fix": [
+    "4.0.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-10-27",
+   "days": 9.3
+  },
+  {
+   "id": "GHSA-3pgj-pg6c-r5p7",
+   "package": "oauthlib",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.2.1"
+   ],
+   "new_fix": [
+    "3.2.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-09-16",
+   "days": 143.0
+  },
+  {
+   "id": "GHSA-4fg5-j4mm-wfpg",
+   "package": "apache-airflow",
+   "severity": "MODERATE",
+   "kind": "only a prerelease changed",
+   "old_fix": [
+    "2.4.0b1"
+   ],
+   "new_fix": [
+    "2.4.0rc1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-09-22",
+   "days": 719.8
+  },
+  {
+   "id": "GHSA-4hh5-2678-83fx",
+   "package": "prefect",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.14.3"
+   ],
+   "new_fix": [
+    "2.16.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-11-27",
+   "days": 115.7
+  },
+  {
+   "id": "GHSA-4j5j-58j7-6c3w",
+   "package": "dulwich",
+   "severity": "CRITICAL",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.9.9"
+   ],
+   "new_fix": [
+    "0.9.10"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-04-30",
+   "days": 744.6
+  },
+  {
+   "id": "GHSA-4xh5-x5gv-qwph",
+   "package": "pip",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "25.2"
+   ],
+   "new_fix": [
+    "25.3"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-09-24",
+   "days": 5.9
+  },
+  {
+   "id": "GHSA-5pv6-rprw-82wv",
+   "package": "horizon",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "19.4.0"
+   ],
+   "new_fix": [
+    "20.2.0"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2023-08-23",
+   "days": 394.4
+  },
+  {
+   "id": "GHSA-5rp4-749p-vx26",
+   "package": "apache-airflow",
+   "severity": "HIGH",
+   "kind": "only a prerelease changed",
+   "old_fix": [
+    "2.4.0b1"
+   ],
+   "new_fix": [
+    "2.4.0rc1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-09-22",
+   "days": 719.8
+  },
+  {
+   "id": "GHSA-65xw-pcqw-hjrh",
+   "package": "apache-airflow",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "2.2.3"
+   ],
+   "new_fix": [
+    "2.2.4rc1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-03-01",
+   "days": 736.1
+  },
+  {
+   "id": "GHSA-7m8f-hgjq-8gc9",
+   "package": "aiosend",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.0.6"
+   ],
+   "new_fix": [
+    "3.0.7"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-05-22",
+   "days": 75.9
+  },
+  {
+   "id": "GHSA-89gg-p5r5-q6r4",
+   "package": "monai",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.5.2"
+   ],
+   "new_fix": [
+    "1.6.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-04-07",
+   "days": 115.1
+  },
+  {
+   "id": "GHSA-8ggh-xwr9-3373",
+   "package": "ansible",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "12.0.0"
+   ],
+   "new_fix": [
+    "12.2.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-12-05",
+   "days": 0.8
+  },
+  {
+   "id": "GHSA-95mg-jgfx-54v9",
+   "package": "apache-superset",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.0.1"
+   ],
+   "new_fix": [
+    "2.1.2",
+    "3.1.0rc1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-12-19",
+   "days": 191.8
+  },
+  {
+   "id": "GHSA-9hxf-ppjv-w6rq",
+   "package": "grpcio",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.53.0"
+   ],
+   "new_fix": [
+    "1.53.1",
+    "1.54.2"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2023-07-06",
+   "days": 768.6
+  },
+  {
+   "id": "GHSA-9jmq-rx5f-8jwq",
+   "package": "nbconvert",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "6.3"
+   ],
+   "new_fix": [
+    "6.5.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-08-10",
+   "days": 13.0
+  },
+  {
+   "id": "GHSA-c2jg-hw38-jrqq",
+   "package": "twisted",
+   "severity": "CRITICAL",
+   "kind": "only a prerelease changed",
+   "old_fix": [
+    "22.4.0rc1"
+   ],
+   "new_fix": [
+    "22.4.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2022-04-04",
+   "days": 53.1
+  },
+  {
+   "id": "GHSA-cfgp-2977-2fmm",
+   "package": "grpcio",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.53.0"
+   ],
+   "new_fix": [
+    "1.53.1",
+    "1.54.2"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2023-07-05",
+   "days": 769.8
+  },
+  {
+   "id": "GHSA-f83h-ghpp-7wcc",
+   "package": "pdfminer-six",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "20251107"
+   ],
+   "new_fix": [
+    "20251230"
+   ],
+   "reversed": false,
+   "text_mentions_it": true,
+   "first": "2025-11-07",
+   "days": 7.1
+  },
+  {
+   "id": "GHSA-gc24-px2r-5qmf",
+   "package": "bambuddy",
+   "severity": "CRITICAL",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "0.1.6.2"
+   ],
+   "new_fix": [
+    "0.1.7"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-02-02",
+   "days": 0.8
+  },
+  {
+   "id": "GHSA-gf2q-j2qq-pjf2",
+   "package": "keystone",
+   "severity": "HIGH",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "8.0.0"
+   ],
+   "new_fix": [
+    "2012.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2023-02-14",
+   "days": 183.8
+  },
+  {
+   "id": "GHSA-hhx9-4vw2-x54r",
+   "package": "kallithea",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.1"
+   ],
+   "new_fix": [
+    "0.2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-04-29",
+   "days": 148.2
+  },
+  {
+   "id": "GHSA-j6f7-hghw-g437",
+   "package": "bottle",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.12.10"
+   ],
+   "new_fix": [
+    "0.12.11"
+   ],
+   "reversed": true,
+   "text_mentions_it": false,
+   "first": "2022-05-31",
+   "days": 835.9
+  },
+  {
+   "id": "GHSA-mcrp-whpw-jp68",
+   "package": "invokeai",
+   "severity": "CRITICAL",
+   "kind": "only a prerelease changed",
+   "old_fix": [
+    "5.4.3rc1"
+   ],
+   "new_fix": [
+    "5.4.3rc2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2025-03-21",
+   "days": 60.1
+  },
+  {
+   "id": "GHSA-pf5v-pqfv-x8jj",
+   "package": "opencanary",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.9.4"
+   ],
+   "new_fix": [
+    "0.9.5"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-10-14",
+   "days": 3.8
+  },
+  {
+   "id": "GHSA-q34m-jh98-gwm2",
+   "package": "quart",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.19.7"
+   ],
+   "new_fix": [
+    "0.20.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-10-25",
+   "days": 63.0
+  },
+  {
+   "id": "GHSA-q84m-rmw3-4382",
+   "package": "langchain-core",
+   "severity": "MODERATE",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.1.34"
+   ],
+   "new_fix": [
+    "0.1.35"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-03-26",
+   "days": 0.9
+  },
+  {
+   "id": "GHSA-rf6x-r45m-xv3w",
+   "package": "langflow",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "1.7.2"
+   ],
+   "new_fix": [
+    "1.9.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-03-18",
+   "days": 79.5
+  },
+  {
+   "id": "GHSA-rqg8-xjp2-pg9w",
+   "package": "linotp",
+   "severity": "CRITICAL",
+   "kind": "named version is not in the registry",
+   "old_fix": [
+    "2.10.5.3"
+   ],
+   "new_fix": [
+    "2.11.1"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-04-29",
+   "days": 154.3
+  },
+  {
+   "id": "GHSA-vf7j-cmrj-pmmm",
+   "package": "zenml",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "0.44.1"
+   ],
+   "new_fix": [
+    "0.42.2",
+    "0.43.1",
+    "0.44.4",
+    "0.46.7"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-02-27",
+   "days": 2.1
+  },
+  {
+   "id": "GHSA-wqmh-qccw-pqwf",
+   "package": "mlflow",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "3.17.2"
+   ],
+   "new_fix": [
+    "3.18.0"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2026-10-23",
+   "days": 38.7
+  },
+  {
+   "id": "GHSA-x634-34m9-96mp",
+   "package": "neutron",
+   "severity": "HIGH",
+   "kind": "installable version now listed as affected",
+   "old_fix": [
+    "11.0.5",
+    "12.0.3"
+   ],
+   "new_fix": [
+    "11.0.6",
+    "12.0.4",
+    "13.0.0.0b2"
+   ],
+   "reversed": false,
+   "text_mentions_it": false,
+   "first": "2024-04-10",
+   "days": 168.1
+  }
+ ]
+}
