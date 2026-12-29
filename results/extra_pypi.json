@@ -17,7 +17,6 @@
  "reversed": 4,
  "reversed_advisories": 4,
  "text_unchanged": 12,
- "text_mentions_it": 1,
  "list": [
   {
    "id": "GHSA-258h-f687-4226",
@@ -31,7 +30,6 @@
     "0.2.5"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-07-31",
    "days": 103.9
   },
@@ -47,7 +45,6 @@
     "4.0.1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-10-27",
    "days": 9.3
   },
@@ -63,7 +60,6 @@
     "3.2.2"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-09-16",
    "days": 143.0
   },
@@ -79,7 +75,6 @@
     "2.4.0rc1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-09-22",
    "days": 719.8
   },
@@ -95,7 +90,6 @@
     "2.16.5"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2023-11-27",
    "days": 115.7
   },
@@ -111,7 +105,6 @@
     "0.9.10"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-04-30",
    "days": 744.6
   },
@@ -127,7 +120,6 @@
     "25.3"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2025-09-24",
    "days": 5.9
   },
@@ -143,7 +135,6 @@
     "20.2.0"
    ],
    "reversed": true,
-   "text_mentions_it": false,
    "first": "2023-08-23",
    "days": 394.4
   },
@@ -159,7 +150,6 @@
     "2.4.0rc1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-09-22",
    "days": 719.8
   },
@@ -175,7 +165,6 @@
     "2.2.4rc1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-03-01",
    "days": 736.1
   },
@@ -191,7 +180,6 @@
     "3.0.7"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-05-22",
    "days": 75.9
   },
@@ -207,7 +195,6 @@
     "1.6.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-04-07",
    "days": 115.1
   },
@@ -223,7 +210,6 @@
     "12.2.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2025-12-05",
    "days": 0.8
   },
@@ -240,7 +226,6 @@
     "3.1.0rc1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2023-12-19",
    "days": 191.8
   },
@@ -257,7 +242,6 @@
     "1.54.2"
    ],
    "reversed": true,
-   "text_mentions_it": false,
    "first": "2023-07-06",
    "days": 768.6
   },
@@ -273,7 +257,6 @@
     "6.5.1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-08-10",
    "days": 13.0
   },
@@ -289,7 +272,6 @@
     "22.4.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2022-04-04",
    "days": 53.1
   },
@@ -306,7 +288,6 @@
     "1.54.2"
    ],
    "reversed": true,
-   "text_mentions_it": false,
    "first": "2023-07-05",
    "days": 769.8
   },
@@ -322,7 +303,6 @@
     "20251230"
    ],
    "reversed": false,
-   "text_mentions_it": true,
    "first": "2025-11-07",
    "days": 7.1
   },
@@ -338,7 +318,6 @@
     "0.1.7"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-02-02",
    "days": 0.8
   },
@@ -354,7 +333,6 @@
     "2012.1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2023-02-14",
    "days": 183.8
   },
@@ -370,7 +348,6 @@
     "0.2"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-04-29",
    "days": 148.2
   },
@@ -386,7 +363,6 @@
     "0.12.11"
    ],
    "reversed": true,
-   "text_mentions_it": false,
    "first": "2022-05-31",
    "days": 835.9
   },
@@ -402,7 +378,6 @@
     "5.4.3rc2"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2025-03-21",
    "days": 60.1
   },
@@ -418,7 +393,6 @@
     "0.9.5"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-10-14",
    "days": 3.8
   },
@@ -434,7 +408,6 @@
     "0.20.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-10-25",
    "days": 63.0
   },
@@ -450,7 +423,6 @@
     "0.1.35"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-03-26",
    "days": 0.9
   },
@@ -466,7 +438,6 @@
     "1.9.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-03-18",
    "days": 79.5
   },
@@ -482,7 +453,6 @@
     "2.11.1"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-04-29",
    "days": 154.3
   },
@@ -501,7 +471,6 @@
     "0.46.7"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-02-27",
    "days": 2.1
   },
@@ -517,7 +486,6 @@
     "3.18.0"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2026-10-23",
    "days": 38.7
   },
@@ -536,7 +504,6 @@
     "13.0.0.0b2"
    ],
    "reversed": false,
-   "text_mentions_it": false,
    "first": "2024-04-10",
    "days": 168.1
   }

@@ -12,6 +12,7 @@ import numpy as np
 
 from core import intervals
 
+END, WINDOW = "2026-12-29T00:00:00Z", 180
 START = "2022-03-01"  # the public repository was filled with older advisories in February 2022
 B = 2000
 
@@ -24,7 +25,9 @@ def view(record, eco, norm, parse):
     out = defaultdict(list)
     for a in record.get("affected", []):
         if a["package"]["ecosystem"] == eco:
-            out[norm(a["package"]["name"])] += intervals(a.get("ranges", []), a.get("versions", []), parse)
+            # in March 2023 the database briefly wrote an empty "fixed" value where no fix was known
+            ranges = [{**r, "events": [e for e in r["events"] if e.get("fixed") != ""]} for r in a.get("ranges", [])]
+            out[norm(a["package"]["name"])] += intervals(ranges, a.get("versions", []), parse)
     return dict(out)
 
 
@@ -59,6 +62,7 @@ def compare(revs, eco, norm, parse, releases):
             return t
         rel = [v for v, d in releases.get(p, ()) if d <= t0]
         out = [d for v, d in releases.get(p, ()) if v in fixes(end)]
+        stable = [v for v in rel if not v.is_prerelease]
         inside0, inside1 = {v for v in rel if covered(v, iv)}, {v for v in rel if covered(v, end)}
         t_bad = since(lambda x: any(covered(v, x) for v in bad)) if bad else None
         t_fix = since(lambda x: bool(fixes(x))) if not old and fixes(end) else None
@@ -71,6 +75,9 @@ def compare(revs, eco, norm, parse, releases):
                      "fix_existed_at_start": bool(t_fix and out and min(out) <= t0),
                      "range_changed": sorted(iv, key=str) != sorted(end, key=str),
                      "releases_added": len(inside1 - inside0), "releases_removed": len(inside0 - inside1),
+                     "stable_removed": sum(not v.is_prerelease for v in inside0 - inside1),
+                     # no fix named, although the newest stable release was already outside the affected range
+                     "newer_unaffected": bool(not old and stable and max(stable) not in inside0),
                      "releases": len(rel), "old_fix": sorted(map(str, bad)), "new_fix": sorted(map(str, fixes(end)))})
     return rows
 
@@ -150,12 +157,16 @@ def summary(rows):
     fix, none = (lambda r: r["had_fix"]), (lambda r: not r["had_fix"])
     q = lambda k: timing([r for r in rows if r[k] is not None], k)
     for r in rows:
+        r["unsafe_in_window"] = r["unsafe_after_days"] is not None and r["unsafe_after_days"] <= WINDOW
+        r["watched"] = (when(END) - when(r["first"])).days >= WINDOW
         r["added"], r["removed"] = r["releases_added"] > 0, r["releases_removed"] > 0
     return {"pairs": len(rows), "packages": len({r["package"] for r in rows}), "range_changed": rate(rows, "range_changed"),
             "unsafe_fix": rate(rows, "unsafe_fix", fix), "fix_added_later": rate(rows, "fix_added_later", none),
             "releases_added": rate(rows, "added", lambda r: r["releases"]), "releases_removed": rate(rows, "removed", lambda r: r["releases"]),
             "days_to_unsafe_correction": q("unsafe_after_days"), "days_to_fix_added": q("fix_added_after_days"),
             "stale_no_fix_days": q("stale_no_fix_days"),
+            "unsafe_within_180_days": rate(rows, "unsafe_in_window", lambda r: r["had_fix"] and r["watched"]),
+            "no_fix_but_newest_unaffected": rate(rows, "newer_unaffected", none),
             "fix_existed_at_start": sum(r["fix_existed_at_start"] for r in rows)}
 
 

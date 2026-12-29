@@ -31,3 +31,5 @@ class NpmVersion:
 
     def __str__(self):
         return self.text
+
+    __repr__ = __str__

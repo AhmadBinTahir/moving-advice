@@ -75,3 +75,18 @@ def test_open_range_can_be_compared_on_npm():
         return r
     r = compare([npm(rev(1, [I("0"), F("2.0.0")])), npm(rev(2, [I("0")]))], "npm", str, NpmVersion, {})[0]
     assert r["range_changed"] and r["unsafe_fix"]
+
+
+def test_empty_fixed_means_no_fix():
+    r = run(rev(1, [I("0"), L("2.0")]), rev(2, [I("0"), F("")]), rev(5, [I("0"), F("2.1")]))
+    assert not r["had_fix"] and r["fix_added_later"] and r["fix_added_after_days"] == 4
+
+
+def test_newest_release_outside_range_without_named_fix():
+    assert run(rev(1, [I("0"), L("2.0")]))["newer_unaffected"] and not run(rev(1, [I("0")]))["newer_unaffected"]
+
+
+def test_cleared_prereleases_are_not_stable():
+    rel = {"p": REL["p"] + [(V("1.5.dev1"), datetime(2024, 1, 1, tzinfo=timezone.utc))]}
+    r = compare([rev(1, [I("0"), F("2.0")]), rev(2, [I("0"), F("1.5.dev1")], [I("1.9"), F("2.1")])], "PyPI", str, V, rel)[0]
+    assert r["releases_removed"] == 1 and r["stable_removed"] == 0
